@@ -1,0 +1,124 @@
+{
+  "n": 14,
+  "jaw_acc": 0.8571428571428571,
+  "side_acc": 0.8571428571428571,
+  "region_acc": 0.2,
+  "position_acc": 0.75,
+  "site_all_acc": 0.2,
+  "final_class_acc": 0.9166666666666666,
+  "final_inflamed_acc": 0.5,
+  "final_both_acc": 0.4166666666666667,
+  "denoms": {
+    "num_jaw": 14,
+    "num_side": 14,
+    "num_region": 5,
+    "num_pos": 12,
+    "site_all_den": 5,
+    "num_cls": 12,
+    "num_infl": 14,
+    "num_both": 12
+  },
+  "class_confusion": {
+    "labels": [
+      "OKC",
+      "DENTIGEROUS",
+      "RADICULAR"
+    ],
+    "matrix": [
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "class_prf": {
+    "OKC": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "support": 6
+    },
+    "DENTIGEROUS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3
+    },
+    "RADICULAR": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "support": 3
+    },
+    "macro": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9444444444444445,
+      "f1": 0.9220779220779222
+    },
+    "weighted": {
+      "precision": 0.9375,
+      "recall": 0.9166666666666667,
+      "f1": 0.9188311688311689
+    },
+    "support": {
+      "OKC": 6,
+      "DENTIGEROUS": 3,
+      "RADICULAR": 3
+    }
+  },
+  "inflamed_confusion": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "matrix": [
+      [
+        5,
+        0
+      ],
+      [
+        7,
+        2
+      ]
+    ]
+  },
+  "inflamed_prf": {
+    "0": {
+      "precision": 0.4166666666666667,
+      "recall": 1.0,
+      "f1": 0.5882352941176471,
+      "support": 5
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 0.2222222222222222,
+      "f1": 0.3636363636363636,
+      "support": 9
+    },
+    "macro": {
+      "precision": 0.7083333333333334,
+      "recall": 0.6111111111111112,
+      "f1": 0.47593582887700536
+    },
+    "weighted": {
+      "precision": 0.7916666666666667,
+      "recall": 0.5,
+      "f1": 0.44385026737967914
+    },
+    "support": {
+      "0": 5,
+      "1": 9
+    }
+  }
+}

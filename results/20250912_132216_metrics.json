@@ -1,0 +1,125 @@
+{
+  "n": 26,
+  "jaw_acc": 0.6923076923076923,
+  "side_acc": 0.76,
+  "region_acc": 0.6,
+  "position_acc": 0.21052631578947367,
+  "site_all_acc": 0.038461538461538464,
+  "site_all_acc_strict": 0.2,
+  "final_class_acc": 0.38461538461538464,
+  "final_inflamed_acc": 0.6153846153846154,
+  "final_both_acc": 0.19230769230769232,
+  "denoms": {
+    "num_jaw": 26,
+    "num_side": 25,
+    "num_region": 5,
+    "num_pos": 19,
+    "num_site_all_eligible": 5,
+    "num_cls": 26,
+    "num_infl": 26,
+    "num_both": 26
+  },
+  "class_prf": {
+    "OKC": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.33333333333333337,
+      "support": 10
+    },
+    "DENTIGEROUS": {
+      "precision": 0.2777777777777778,
+      "recall": 1.0,
+      "f1": 0.4347826086956522,
+      "support": 5
+    },
+    "RADICULAR": {
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1": 0.5454545454545454,
+      "support": 8
+    },
+    "macro": {
+      "precision": 0.7592592592592592,
+      "recall": 0.525,
+      "f1": 0.437856829161177
+    },
+    "weighted": {
+      "precision": 0.8429951690821256,
+      "recall": 0.43478260869565216,
+      "f1": 0.4291688148020852
+    },
+    "support": {
+      "OKC": 10,
+      "DENTIGEROUS": 5,
+      "RADICULAR": 8
+    }
+  },
+  "inflamed_prf": {
+    "0": {
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.28571428571428575,
+      "support": 10
+    },
+    "1": {
+      "precision": 0.6363636363636364,
+      "recall": 0.875,
+      "f1": 0.7368421052631579,
+      "support": 16
+    },
+    "macro": {
+      "precision": 0.5681818181818181,
+      "recall": 0.5375,
+      "f1": 0.5112781954887218
+    },
+    "weighted": {
+      "precision": 0.583916083916084,
+      "recall": 0.6153846153846154,
+      "f1": 0.5633314054366686
+    },
+    "support": {
+      "0": 10,
+      "1": 16
+    }
+  },
+  "class_confusion": {
+    "labels": [
+      "OKC",
+      "DENTIGEROUS",
+      "RADICULAR"
+    ],
+    "matrix": [
+      [
+        2,
+        8,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        5,
+        3
+      ]
+    ]
+  },
+  "inflamed_confusion": {
+    "labels": [
+      "0",
+      "1"
+    ],
+    "matrix": [
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        14
+      ]
+    ]
+  }
+}
