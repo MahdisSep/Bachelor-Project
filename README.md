@@ -69,14 +69,37 @@ The multimodal approach demonstrated superior performance across all standard me
 
 ### Dataset
 
+#### Histography data
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/histography%20data.png)
 
-![images](https://github.com/MahdisSep/CV-Fundamentals-Mini-Projects/blob/main/calculate_area/chale.png)
-![images](https://github.com/MahdisSep/CV-Fundamentals-Mini-Projects/blob/main/detect%20skin/initial2/initial/skin%20Detected/image_one.png)
-![images](https://github.com/MahdisSep/CV-Fundamentals-Mini-Projects/blob/main/detect%20skin/initial2/initial/skin%20Detected/image_three.png)
-![images](https://github.com/MahdisSep/CV-Fundamentals-Mini-Projects/blob/main/tic_tac_toe/initial/Data/O%20Wins.png)
-![images](https://github.com/MahdisSep/CV-Fundamentals-Mini-Projects/blob/main/tic_tac_toe/initial/Data/X%20Wins.png)
+#### Radiography data
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/radiography%20data.png)
 
+#### Demographic data
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/demographic%20data.png)
 
+#### Project flow diagram
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/fine-tuning6.png)
+
+#### Models input prompt
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/fine-tuning6.png)
+
+#### Training loss curve
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/20250914_163535_loss_curve.png)
+
+#### Base model example result
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/base-results1.png)
+#### Fine-Tuning model example result
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/fine-tuning4.png)
+
+#### Comparing result graph
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/comparing-results1.png)
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/comparing-results2.png)
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/comparing-results3.png)
+
+#### Comparing result table
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/fine-tuning6.png)
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/results%20of%20cyst%20region.png)
 
 ---
 
