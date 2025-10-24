@@ -79,10 +79,10 @@ The multimodal approach demonstrated superior performance across all standard me
 ![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/demographic%20data.png)
 
 ### Project flow diagram
-![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/fine-tuning6.png)
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/Project%20diagram.png)
 
 ### Models input prompt
-![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/fine-tuning6.png)
+![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/Prompt.png)
 
 ### Training loss curve
 ![images](https://github.com/MahdisSep/Multimodal-AI-Odontogenic-Cyst-Diagnosis/blob/main/results/20250914_163535_loss_curve.png)
